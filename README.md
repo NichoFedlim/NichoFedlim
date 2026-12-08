@@ -6,9 +6,9 @@
 5. 💞️ I’m looking to collaborate on everything, especially web development, basic data analytics, and basic machine learning projects.
    
 6. 📫 How to reach me:
-by Email - nicholasfedlim@gmail.com
+by Email - nicholasfedlim@gmail.com, or by LinkedIn - [Nicholas Fedlim](https://www.linkedin.com/in/nicholas-fedlim-a56609332/)
 
-7. 😄 Pronouns: he/his
+8. 😄 Pronouns: he/his
 - ⚡ Fun fact: I play the Piano and badminton.
 I am a beginner in coding.
 Nothing special about me, just carry on with everyday life.
